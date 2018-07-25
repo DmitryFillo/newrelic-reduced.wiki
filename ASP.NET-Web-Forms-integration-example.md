@@ -31,7 +31,7 @@ private void AddNewRelicBrowserMonitoringPluginOnPageRenderComplete(object sende
 
     // add newrelic-reduced plugin
     var scriptNewRelic = $"<script src=\"https://cdn.jsdelivr.net/npm/newrelic-reduced@{nrReducedVersion}/lib/index.js\"></script>";
-    page.Header.Controls.AddAt(0, new LiteralControl(scriptNewRelic));
+    page.Header?.Controls.AddAt(0, new LiteralControl(scriptNewRelic));
 
     // add settings js code
     var scriptSettings = $@"
