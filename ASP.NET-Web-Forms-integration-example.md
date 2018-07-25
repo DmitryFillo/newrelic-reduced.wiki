@@ -41,6 +41,6 @@ private void AddNewRelicBrowserMonitoringPluginOnPageRenderComplete(object sende
             window.NRReducedFactor = ""{factor}"";
         </script>
     ";
-    page.Header.Controls.AddAt(0, new LiteralControl(scriptSettings));
+    page.Header?.Controls.AddAt(0, new LiteralControl(scriptSettings));
 }
 ```
